@@ -1,0 +1,97 @@
+# .gitignore for a mixed .NET (C#) and Python project
+
+# Visual Studio / IDEs
+.vs/
+.vscode/
+.idea/
+
+# Build outputs
+bin/
+obj/
+Debug/
+Release/
+
+# Rider
+*.sln.iml
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+
+# ASP.NET temporary files
+*.db
+
+# Publish outputs
+publish/
+
+# MonoDevelop
+*.pidb
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+*.whl
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+
+# Python packaging
+pip-wheel-metadata/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Byte-compiled / optimized / static files
+*.pyc
+
+# Coverage
+.coverage
+htmlcov/
+
+# IDEs
+*.idea/
+
+# Ignore compiled binaries
+*.dll
+*.exe
+*.so
+
+# Rider / ReSharper
+_ReSharper*/
+
+# Node (if used)
+node_modules/
+
+# Terraform state (if used)
+*.tfstate
+*.tfstate.*
+
+# JetBrains
+*.iml
+
+# Misc
+*.log
+
+# End
